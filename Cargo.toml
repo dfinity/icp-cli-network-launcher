@@ -1,6 +1,6 @@
 [package]
 name = "icp-cli-network-launcher"
-version = "16.1.0-2026-11-20-03-19"
+version = "16.1.0-2026-11-27-03-20"
 edition = "2024"
 authors = ["DFINITY Stiftung <sdk@dfinity.org>"]
 license = "Apache-2.0"
@@ -15,7 +15,7 @@ clap = { version = "4.5.53", features = ["derive", "env"] }
 hex = "0.4.3"
 ic_principal = "0.1.1"
 notify = "8.2.0"
-pocket-ic = { git = "https://github.com/dfinity/ic", rev = "da6233202a0ae1bc778c37a14dc28a2aea2c6590" }
+pocket-ic = { git = "https://github.com/dfinity/ic", rev = "eb8309488f14e1415ff6567bd706d514a5167b94" }
 reqwest = { version = "0.13.4", default-features = false, features = ["rustls", "json"] }
 semver = "1.0.27"
 serde = { version = "1.0.228", features = ["derive"] }
